@@ -78,7 +78,7 @@ jobs:
           restore-keys: ${{ runner.os }}-node-
 
       - name: Set up Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v6
 
       - name: Set up Rust
         uses: dtolnay/rust-toolchain@stable
